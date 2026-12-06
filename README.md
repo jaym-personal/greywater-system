@@ -358,6 +358,34 @@ aren't.
    stop working, that's a known failure mode, not a sign the underlying fix
    is wrong.
 
+## Photos
+
+**Controller enclosure** — Shelly 2PM Gen4 and Omron PMY2K-US relay, in a
+weatherproof box in the crawlspace:
+
+![Greywater controller electronics](./images/greywater-controller-electronics.jpg)
+
+**Wattstopper switch** — custom Garden/Sewer wall plate (custom panel from an
+Etsy vendor), wired directly to the Shelly's local inputs:
+
+![Wattstopper switch with custom Garden/Sewer panel](./images/wattstopper-switch.jpg)
+
+**Home Assistant dashboard card** — the Greywater System card described
+above, as it actually looks in the HA frontend:
+
+![Home Assistant Greywater System dashboard card](./images/ha-dashboard-card.jpg)
+
+**Aqua2use GWDD unit** — the greywater filtration unit, above ground before
+burial:
+
+![Aqua2use GWDD greywater filtration unit](./images/aqua2use-unit.jpg)
+
+**Aqua2use GWDD, installed** — buried in place next to the foundation, with
+the "Nonpotable reclaimed water" warning label and inlet/outlet plumbing
+visible:
+
+![Aqua2use GWDD installed in the ground](./images/aqua2use-installed.jpg)
+
 ## License
 
 MIT License 2026
