@@ -53,7 +53,7 @@ fix).
 |---|---|---|
 | Aqua2use GWDD Home Greywater Diversion & Filtration - Grey Water Recycling System | GWDD | Filters greywater from house to remove contaminants such as hair, soap, fats, debris |
 | Hi-Lo Sump Pump Switch | Ortis Electronic Adjustable Float Switch Controller with Stainless Steel Anti-Corrosion Dual Sensors | Replaces Aqua2Use internal electronics to give more control of pumping |
-| Yolink Water Leak Sensor | Water Leak Sensor 2 | Prevents spills by allowing greywater output to be switched to sewer if greywater tank starts to overflow |
+| Yolink Water Leak Sensor | Water Leak Sensor 2 | Prevents spills by allowing greywater output to be switched to sewer if greywater tank starts to overflow; exposed to HA as `binary_sensor.graywater_leak_sensor_moisture`, used in the Overflow Protection automation below |
 | Smart relay | Shelly 2PM Gen4 (device `48f6eeda7984`) | Fires momentary pulses to the Omron relay's Set/Reset coils; configured with 1-second auto-off on each output |
 | Latching relay | Omron PMY2K-US, 24VDC coil / DPDT contacts | Latches direction on a momentary pulse; holds position with no continuous power |
 | Diverter actuator | Intermatic PE24VA, 24VAC | Physically moves the valve; has internal end-of-travel cutoff switches |
